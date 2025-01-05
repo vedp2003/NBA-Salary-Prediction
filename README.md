@@ -1,8 +1,9 @@
 # NBA Player Salary Prediction Dashboard - Data Science & Machine Learning
 
-https://nba-salary-prediction.onrender.com/
 
 This project focuses on analyzing NBA player performance data and predicting player salaries using data analysis and machine learning models. The analysis identifies key metrics influencing salaries and provides actionable insights through data visualization, database queries, and modeling.
+
+[▶ View Site Here](https://nba-salary-prediction.onrender.com)   * NOTE: It usually takes ~2 minutes to load if it has not been accessed in a while. So please keep it open and wait for it to become active again!
 
 ---
 
