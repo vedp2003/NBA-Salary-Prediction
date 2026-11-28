@@ -3,6 +3,7 @@ from dash import dcc, html, Input, Output, State
 import pandas as pd
 import numpy as np
 import joblib
+from datetime import datetime
 
 
 random_forest_pipeline = joblib.load("nba_salary_rf_model.pkl")
@@ -238,7 +239,7 @@ app.layout = html.Div([
     className="notes-container"),
 
     html.Footer(
-        "© 2025 Ved Patel. All rights reserved.",
+        f"© {datetime.now().year} Ved Patel. All rights reserved.",
         style={
             "textAlign": "center",
             "padding": "15px",
